@@ -1,0 +1,14 @@
+/* TEAM */
+Name: Mingliang Hao (郝铭梁)
+Role: Undergraduate Student
+Location: Shanghai, China
+University: Shanghai Jiao Tong University
+Email: fhy_elixir@sjtu.edu.cn
+GitHub: https://github.com/AntiElixir
+
+/* SITE */
+Last update: 2026-12-16
+Language: English, Chinese
+Doctype: HTML5
+Components: Static HTML, CSS, GitHub Pages
+IDE: Qoder
