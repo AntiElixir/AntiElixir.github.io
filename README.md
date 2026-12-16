@@ -20,7 +20,7 @@ Open `http://127.0.0.1:4000`.
 - `contact.html` — contact page
 - `404.html` — not-found page
 - `styles.css` — the single stylesheet
-- `sunset-photo.jpg`, `favicon.svg` — shared image and icon
+- `sunset-photo.jpg` — shared image
 
 ## Deployment
 
